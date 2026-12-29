@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>هدية زبيدتي</title>
+<meta name="claude:search" content="هدية رأس سنة 2027 لزبيدة: عدّاد تنازلي نبيتي، وظرف بختم شمع يفتح على جواب حب ورسالة لكل شهر من 2026. New Year countdown love letter gift.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2b060c;--glow:#541019;--ink:#f3e3d8;--dim:#c29d97;--gold:#d9b47a;--paper:#e9e0d0;--text:#3b1a14;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b060c}}
+:root[data-theme="dark"]{--bg:#2b060c}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,var(--glow),var(--bg) 70%) fixed,var(--bg);color:var(--ink);font-family:Amiri,serif;text-align:center;min-height:100vh;padding:24px 16px;overflow-x:hidden}
+section{max-width:460px;margin:auto;min-height:calc(100vh - 48px);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px}
+[hidden]{display:none!important}
+.en{font-family:'Cormorant Garamond',serif;direction:ltr}
+.year{font-size:6rem;line-height:1;letter-spacing:.06em;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.sp{letter-spacing:.45em;color:var(--dim)}
+.script{font-family:'Great Vibes',cursive;font-size:3.6rem;font-weight:400;line-height:1.2;direction:ltr}
+#timer{display:flex;direction:ltr;justify-content:space-between;width:100%;max-width:360px;margin-top:20px}
+#timer b{display:block;font-size:2.2rem;font-weight:500;font-variant-numeric:tabular-nums}
+#timer small{font-size:.75rem;letter-spacing:.2em;color:var(--dim)}
+.env{position:relative;width:min(100%,360px);aspect-ratio:7/5;border:1px solid #d9b47a44;border-radius:6px;background:#5c0d17;cursor:pointer;overflow:hidden;box-shadow:0 20px 50px #0008;margin:20px 0}
+.env svg{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;width:74px;height:74px;border-radius:46% 54% 50% 50%;background:radial-gradient(circle at 35% 30%,#c4303f,#7a0f1c);box-shadow:0 4px 10px #0009,inset 0 0 0 7px #0002;font-size:2rem;line-height:70px;color:#f3c9b8}
+.env.open{animation:o 1s forwards}
+@keyframes o{to{transform:scale(1.15);opacity:0}}
+button.b{font:600 1.15rem Amiri,serif;background:none;color:var(--ink);border:1px solid var(--gold);border-radius:30px;padding:8px 30px;cursor:pointer}
+button.b:disabled{opacity:.3}
+button:focus-visible{outline:3px solid var(--gold)}
+.paper{background:var(--paper);color:var(--text);padding:30px 22px;border-radius:4px;box-shadow:0 15px 40px #0009,inset 0 0 60px #8a6a4433;width:100%;font-size:1.2rem;line-height:2;text-align:right}
+.paper p+p{margin-top:18px}
+.paper h2{text-align:center;font-size:2.2rem;margin-bottom:12px;color:#7a0f1c}
+.month{min-height:400px}
+.f{position:fixed;top:-10px;border-radius:50%;background:var(--gold);pointer-events:none;animation:f linear infinite}
+@keyframes f{to{transform:translate(30px,105vh)}}
+@media (prefers-reduced-motion:reduce){.f{display:none}}
+.sky{width:100%;max-width:380px;overflow:visible;direction:ltr}
+.sky line{stroke:var(--gold);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;animation:dr .9s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.star{fill:var(--gold);opacity:.3;cursor:pointer;transform-box:fill-box;transform-origin:center}
+.star.lit{opacity:1}
+.star.now{opacity:1;fill:#fff8e8;animation:tw 1s infinite alternate}
+@keyframes tw{to{transform:scale(1.5)}}
+#heart{fill:#c4303f;opacity:0;transition:opacity 1.5s}
+#heart.on{opacity:.55}
+#say{font-size:1.35rem;line-height:1.9;min-height:8rem}
+video{width:100%;border-radius:10px;background:#000;box-shadow:0 15px 40px #000a}
+</style>
+</head>
+<body>
+<section id="lock">
+  <div class="en year" id="year">2027</div>
+  <div class="en sp">NEW YEAR</div>
+  <h1 class="script">Countdown</h1>
+  <div class="en" id="timer"><div><b id="d">00</b><small>DAYS</small></div><div><b id="h">00</b><small>HOURS</small></div><div><b id="m">00</b><small>MINUTES</small></div><div><b id="s">00</b><small>SECONDS</small></div></div>
+  <p class="en" style="font-size:1.15rem;color:var(--dim)">Come back on the night of December 31, at 12.</p>
+</section>
+<section id="envelope" hidden>
+  <h2 class="script">For you</h2>
+  <button class="env" id="env" aria-label="افتحي الظرف">
+    <svg viewBox="0 0 350 250" preserveAspectRatio="none" fill="none" stroke="#d9b47a" stroke-opacity=".45"><path d="M0 0L175 148L350 0M0 250L135 115M350 250L215 115"/><rect x="10" y="10" width="330" height="230" stroke-dasharray="2 6"/></svg>
+    <span class="seal">♥</span>
+  </button>
+  <div class="en sp">OPEN</div>
+</section>
+<section id="letter" hidden>
+  <article class="paper">
+    <p>إلى حبيبتي، وإلى كلّ ما أرجوه من العمر.</p>
+    <p>في اللحظات الأخيرة من هذا العام، حين يستعدّ الزمن لطيّ صفحةٍ أخرى من أعمارنا، أجدني غارقًا في تأمّل نعمة وجودكِ في حياتي، متسائلًا كيف استطاع إنسانٌ واحد أن يجعل لهذا العالم، بكلّ اتّساعه، معنى مختلفًا في قلبي.<br>منذ أن أحببتكِ، لم أعد أنظر إلى العمر على أنّه مجموعة من السنين، بل أصبحت أراه مجموعةً من اللحظات التي أتمنّى أن أقضيها معكِ. لم تعد البدايات تعنيني ما لم تكوني فيها، ولم تعد النهايات تخيفني ما دمتِ إلى جواري.<br>أحبّكِ بطريقةٍ تعجز عنها اللغة، وكأنّ في صدري حديثًا خُلِق قبل الكلمات، وشعورًا أعمق من أن تحتويه الحروف. وكلّما حاولت أن أصف لكِ مكانتكِ في قلبي، شعرت بأنّني أنتقص من عظمة ما أشعر به تجاهكِ.</p>
+    <p>وفي هذا العام الجديد، أتمنّى أن أكون لكِ الأمان حين تضيق بكِ الحياة، والسكينة حين يثقل العالم على روحكِ، والرفيق الذي تستطيعين أن تكوني أمامه على سجيتكِ دون خوفٍ أو تردّد. أريد أن أحبّكِ في أيامكِ المشرقة والمنطفئة، في قوّتكِ وضعفكِ، وفي كلّ حالاتكِ التي قد لا تحبّين فيها نفسكِ بالقدر الكافي.</p>
+  </article>
+  <button class="b" id="story">حكايتنا شهر بشهر</button>
+</section>
+<section id="months" hidden>
+  <article class="paper month" aria-live="polite"><h2 id="name"></h2><p id="words"></p></article>
+  <div><button class="b" id="prev">اللي فات</button> <button class="b" id="next">اللي بعده</button></div>
+</section>
+<section id="welcome" hidden>
+  <h2 class="script">Welcome 2027</h2>
+  <article class="paper"><p>زبيدتي،</p><p>أهلاً بسنة جديدة أنا داخلها وقلبي معاكي. مش هوعدك إن كل أيامها هتبقى سهلة، لكن هوعدك إني أكون جنبك فيها. أفرح لفرحك، وأسمعك لما تتعبي، وأختارك كل يوم من جديد.</p><p>كل سنة وإنتي حبيبتي، وكل سنة وإنتي أحلى حاجة في عمري. بحبك ♥</p></article>
+  <button class="b" id="toStars">لسه فيه مفاجأة</button>
+</section>
+<section id="stars" hidden>
+  <h2 style="font-size:2.6rem">تدري؟</h2>
+  <p style="color:var(--dim)">المسي النجمة اللي بتلمع</p>
+  <svg class="sky" viewBox="80 410 420 370"><path id="heart"/><g id="lines"></g><g id="pts"></g></svg>
+  <p id="say" aria-live="polite"></p>
+  <button class="b" id="toVideo" hidden>آخر هدية</button>
+</section>
+<section id="film" hidden>
+  <h2 style="font-size:2.2rem">دي ليكي</h2>
+  <video id="vid" src="video.mp4" controls playsinline preload="metadata"></video>
+  <p id="novid" hidden>الفيديو مش موجود هنا. لازم ملف video.mp4 يكون جنب الصفحة.</p>
+  <button class="b" id="again">من الأول</button>
+</section>
+<script>
+const M=[
+['يناير','يا زبيدتي، مع أول يوم في السنة كانت أول أمنية في قلبي إنك تفضلي بخير. مش عايز من الأيام الجديدة غير ضحكتك وصوتك وإحساس إنك قريبة مني. لو السنة كتاب، فأنا عايز اسمك في أول سطر فيه. بيكي أي بداية بتبقى مطمنة.'],
+['فبراير','الناس بتستنى يوم في فبراير عشان تقول بحبك، وأنا مش محتاج يوم. بحبك وإنتي فرحانة، وبحبك وإنتي زعلانة وساكتة. بحب تفاصيلك الصغيرة اللي يمكن إنتي نفسك مش واخدة بالك منها. كل يوم معاكي هو عيد الحب بتاعي.'],
+['مارس','الربيع بيفتّح الورد، وإنتي بتفتّحي قلبي. من ساعة ما عرفتك والحاجات العادية بقى ليها طعم تاني. حتى الكلام البسيط بينا بيفضل معايا طول اليوم. إنتي أحلى حاجة أزهرت في عمري.'],
+['أبريل','لو قلتلك إني عدّى عليا يوم من غير ما أفكر فيكي تبقى أكبر كدبة أبريل. بفتكرك في الزحمة وفي الهدوء. ولما يحصل معايا أي حاجة حلوة، أول حد نفسي أحكيله هو إنتي. إنتي الحقيقة الحلوة في حياتي.'],
+['مايو','يا زبيدة، لما الدنيا بتتقل عليا بفتكرك فأهدى. وجودك لوحده بيقولي إن لسه في حاجات تستاهل. عايز أكون ليكي نفس الأمان ده. شكراً على صبرك وحنيتك، وشكراً إنك إنتي.'],
+['يونيو','الأيام بقت أطول، ويا ريتها كلها كانت معاكي. كلمة منك بترد الروح أكتر من أي نسمة في عز الحر. مهما كان يومي متعب، صوتك بيمسح التعب كله. خليكي دايماً قريبة.'],
+['يوليو','نص السنة عدى بسرعة، وأنا لسه عندي كلام كتير ليكي. لو الزمن رجع بيا من الأول، هدوّر عليكي تاني وهختارك تاني. مش عشان كل الأيام سهلة، لكن عشان معاكي كل يوم يستاهل. إنتي اختياري.'],
+['أغسطس','في أغسطس كل حاجة حر، وأحلى حاجة دافية عندي هي حبك. نفسي نجمع ذكريات كتير: خروجات وضحك من غير سبب وسهر في الكلام. حتى الخناقات الصغيرة عايزها تنتهي وإحنا أقرب. عايز عمري كله يبقى فيه إنتي.'],
+['سبتمبر','سبتمبر شهر البدايات، وأنا كل يوم ببدأ أحبك من جديد. كل ما أعرفك أكتر ألاقي سبب جديد يخليني متمسك بيكي. أحلامك تهمني زي أحلامي. وهفضل في ضهرك لحد ما تحققيها.'],
+['أكتوبر','الجو بيهدى والليل بيطول، ومفيش أحلى من إني أقضيه في الكلام معاكي. معاكي بقول اللي في قلبي من غير ما أرتب كلامي. وعايزك إنتي كمان تحكيلي كل حاجة، الحلو والمضايق. قلبي دايماً سامعك.'],
+['نوفمبر','لما بعدّ النعم اللي في حياتي، بلاقي اسمك في أولها. ممكن مقولش ده كل يوم، بس أنا ممتن لكل لحظة اهتميتي فيها بيا. وممتن إنك استحملتيني في أيامي الصعبة. ربنا يخليكي ليا يا زبيدتي.'],
+['ديسمبر','السنة بتقفل آخر صفحة، وحبك في قلبي لسه في أول سطوره. عدّينا شهور فيها ضحك وتعب وشوق، وطلعت منها وأنا عايزك أكتر. سامحيني لو قصرت في يوم. وتعالي نبدأ 2027 وإيدي في إيدك.']
+];
+const $=id=>document.getElementById(id);
+const target=new Date(2027,0,1).getTime();
+let i=0,taps=0,wait,t,done=false;
+const go=id=>{['lock','envelope','letter','months','welcome','stars','film'].forEach(x=>$(x).hidden=x!==id);scrollTo(0,0)};
+function unlock(){if(done)return;done=true;clearInterval(t);go('envelope')}
+function tick(){
+  const l=Math.ceil((target-Date.now())/1000);
+  if(l<=0){unlock();return}
+  [['d',l/86400],['h',l/3600%24],['m',l/60%60],['s',l%60]].forEach(([k,v])=>$(k).textContent=String(Math.floor(v)).padStart(2,'0'));
+}
+/* للتجربة: 5 دوسات ورا بعض على 2027 */
+$('year').onclick=()=>{clearTimeout(wait);if(++taps>=5)unlock();wait=setTimeout(()=>taps=0,1500)};
+$('env').onclick=()=>{$('env').classList.add('open');setTimeout(()=>go('letter'),1000)};
+function show(){$('name').textContent=M[i][0];$('words').textContent=M[i][1];$('prev').disabled=!i;$('next').textContent=i===M.length-1?'Welcome 2027':'اللي بعده';scrollTo(0,0)}
+$('story').onclick=()=>{go('months');show()};
+$('next').onclick=()=>{if(i===M.length-1)go('welcome');else{i++;show()}};
+$('prev').onclick=()=>{i--;show()};
+for(let k=0;k<45;k++){const e=document.createElement('i'),z=1+Math.random()*3+'px';e.className='f';
+  Object.assign(e.style,{width:z,height:z,left:Math.random()*95+'vw',opacity:.2+Math.random()*.6,animationDuration:8+Math.random()*12+'s',animationDelay:-Math.random()*20+'s'});document.body.appendChild(e)}
+const P=[[222,440],[148,454],[110,526],[143,611],[288,750],[434,611],[466,526],[428,454],[354,441],[288,501]];
+const W=['من أول ما عرفتك وأنا شايف الدنيا أحلى.','ضحكتك أقرب طريق لقلبي.','عينيكي حكاية مش عايز أخلص منها.','معاكي بحس إني في بيتي.','لو كل نجمة أمنية، فأمنياتي كلها إنتي.','إنتي الدعوة اللي بكررها من غير ما أزهق.','حتى وإنتي بعيدة، مكانك قريب جداً.','بحب طيبتك، وبحب جنانك، وبحبك كلك.','مش عايز عمر أطول قد ما عايز عمر معاكي.','ووصلنا لآخر نجمة، بس حبي ليكي ملوش آخر.'];
+const NS='http://www.w3.org/2000/svg';
+const add=(g,tag,a)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);$(g).appendChild(e);return e};
+const line=(a,b)=>add('lines','line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],pathLength:1});
+let n=0,S=[];
+function sky(){
+  n=0;$('lines').textContent=$('pts').textContent=$('say').textContent='';$('heart').classList.remove('on');$('toVideo').hidden=true;
+  $('heart').setAttribute('d','M'+P.join('L')+'Z');
+  S=P.map(([x,y],k)=>{const s=add('pts','path',{d:`M${x} ${y-18}Q${x} ${y} ${x+18} ${y}Q${x} ${y} ${x} ${y+18}Q${x} ${y} ${x-18} ${y}Q${x} ${y} ${x} ${y-18}`,class:'star',stroke:'transparent','stroke-width':22,tabindex:0,role:'button','aria-label':'نجمة '+(k+1)});
+    s.onclick=()=>tap(k);s.onkeydown=e=>{if(e.key==='Enter')tap(k)};return s});
+  S[0].classList.add('now');
+}
+function tap(k){
+  if(k!==n)return;
+  S[k].setAttribute('class','star lit');if(k)line(P[k-1],P[k]);$('say').textContent=W[k];n++;
+  if(n<P.length){S[n].classList.add('now');return}
+  line(P[n-1],P[0]);
+  setTimeout(()=>{$('heart').classList.add('on');$('say').textContent='يا زبيدتي، النجوم دي رسمت قلب، وقلبي أنا مرسوم عليه اسمك. بحبك النهارده وبكرة وكل سنة جاية ♥';$('toVideo').hidden=false},1000);
+}
+$('toStars').onclick=()=>{go('stars');sky()};
+$('toVideo').onclick=()=>{go('film');$('vid').play().catch(()=>{})};
+$('vid').onerror=()=>{$('vid').hidden=true;$('novid').hidden=false};
+$('again').onclick=()=>{$('vid').pause();i=0;go('envelope');$('env').classList.remove('open')};
+t=setInterval(tick,500);tick();
+</script>
+</body>
+</html>
